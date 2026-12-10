@@ -1,0 +1,13 @@
+# Django practice
+Django>=6.0
+django-extensions
+psycopg2-binary
+python-dotenv
+
+# FastAPI + SQLAlchemy practice
+fastapi
+uvicorn[standard]
+SQLAlchemy>=2.0
+
+# Notebooks
+ipykernel
